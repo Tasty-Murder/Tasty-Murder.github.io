@@ -13,8 +13,12 @@ set -euo pipefail
 
 # name  repo
 PROJECTS=(
-  "regshot-rs Tasty-Murder/regshot-rs"
 )
+
+if [ ${#PROJECTS[@]} -eq 0 ]; then
+  echo "No project docs to build."
+  exit 0
+fi
 
 : "${PROJECTS_TOKEN:?PROJECTS_TOKEN secret is not set — see scripts/build-project-docs.sh}"
 

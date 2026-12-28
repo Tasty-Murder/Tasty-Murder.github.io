@@ -8,7 +8,7 @@
     "brainfuck", "useafter", "overwrite", "hardcoded",
     "blowfish", "tailwindcss", "hugo",
     "Yehonatan", "Kazarski", "Yoni", "writeups", "cybersecurity",
-    "regshot", "Regshot", "mkdocs"
+    "mkdocs"
   ],
   "ignorePaths": ["themes/**", "public/**", "resources/**", "*.lock"],
   "ignoreRegExpList": [
